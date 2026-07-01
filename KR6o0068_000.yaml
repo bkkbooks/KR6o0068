@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0068/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菩提心觀釋
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1663.xml
+    old_id: T32n1663
+hash: sha256:bb4efdbb202f7c9f2fc7822f9893432d6d9911204c389618d9999b30f4ea0ff0
